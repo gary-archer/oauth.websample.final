@@ -1,0 +1,15 @@
+{
+  "typescript": {
+    "blockPadding": "maintain",
+    "importDeclaration.spaceSurroundingNamedImports": false,
+    "indentWidth": 4,
+    "lineWidth": 120,
+    "quoteStyle": "preferSingle"
+  },
+  "excludes": [
+    "**/node_modules"
+  ],
+  "plugins": [
+    "npm:@dprint/typescript@0.101.0"
+  ]
+}

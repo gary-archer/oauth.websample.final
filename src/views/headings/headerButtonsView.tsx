@@ -106,7 +106,7 @@ export function HeaderButtonsView(props: HeaderButtonsViewProps): JSX.Element {
     /*
      * Render buttons and callback the parent when clicked
      */
-    const disabled = hasData ? false : true;
+    const disabled = !hasData;
     return  (
         <div className='flex flex-wrap'>
             <div className='w-1/5 p-1 my-3 flex'>

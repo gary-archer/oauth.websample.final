@@ -117,12 +117,12 @@ function handleNotFoundPath(request: Request, response: Response) {
 
         // Serve the root level favico.ico file
         const rootPhysicalPath = './';
-        response.sendFile('favicon.ico', {root: rootPhysicalPath});
+        response.sendFile('favicon.ico', { root: rootPhysicalPath });
 
     } else if (requestPath.startsWith(spaBasePath)) {
 
         // Within the SPA serve the defeault document
-        response.sendFile('index.html', {root: spaPhysicalRoot});
+        response.sendFile('index.html', { root: spaPhysicalRoot });
 
     } else {
 

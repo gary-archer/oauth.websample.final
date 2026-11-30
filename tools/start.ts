@@ -10,7 +10,7 @@ const server = spawn(
     {
         stdio: 'inherit',
         shell: process.platform === 'win32',
-    }
+    },
 );
 
 /*
@@ -27,7 +27,7 @@ const rollup = spawn(
             ...process.env,
             NODE_OPTIONS: '--import tsx',
         },
-    }
+    },
 );
 
 /*

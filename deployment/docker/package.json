@@ -9,7 +9,6 @@
     "node": ">=26"
   },
   "scripts": {
-    "lint": "eslint .",
     "build": "./build.sh"
   },
   "dependencies": {
@@ -20,6 +19,6 @@
     "@types/compression": "^1.8.1",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.6",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   }
 }

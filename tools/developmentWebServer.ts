@@ -1,25 +1,25 @@
 import express, {NextFunction, Request, Response} from 'express';
 import fs from 'node:fs/promises';
 import https from 'node:https';
-import {WebSocketServer, WebSocket} from 'ws';
+import {WebSocket, WebSocketServer} from 'ws';
 
 /*
  * First load configuration
  */
 interface Configuration {
-    hostname: string,
+    hostname: string;
     port: number;
     sslCertificateFileName: string;
     sslCertificatePassword: string;
     trustedHosts: string[];
 }
 
-const configurationFolder = process.env.LOCALAPI ?
-    './deployment/environments/dev-localapi' :
-    './deployment/environments/dev';
+const configurationFolder = process.env.LOCALAPI
+    ? './deployment/environments/dev-localapi'
+    : './deployment/environments/dev';
 
 const configurationJson = await fs.readFile(`${configurationFolder}/webhost.config.json`, 'utf-8');
-const configuration =  JSON.parse(configurationJson) as Configuration;
+const configuration = JSON.parse(configurationJson) as Configuration;
 
 /*
  * Create the Express host and set a strong content security policy
@@ -42,7 +42,7 @@ const httpsOptions = {
 const server = https.createServer(httpsOptions, app);
 const wss = new WebSocketServer({
     server,
-    path: '/reload'
+    path: '/reload',
 });
 
 /*
@@ -109,12 +109,12 @@ function handleNotFoundPath(request: Request, response: Response) {
 
         // Serve the root level favicon.ico file
         const rootPhysicalPath = './';
-        response.sendFile('favicon.ico', {root: rootPhysicalPath});
+        response.sendFile('favicon.ico', { root: rootPhysicalPath });
 
     } else if (requestPath.startsWith(spaBasePath)) {
 
         // Within the SPA serve the default document
-        response.sendFile('index.html', {root: spaPhysicalRoot});
+        response.sendFile('index.html', { root: spaPhysicalRoot });
 
     } else {
 

@@ -61,7 +61,6 @@ export function notifyBrowser(): Plugin {
 export function finalizeBundles(): Plugin {
 
     const plugin: Plugin = {
-
         name: 'finalize-bundles',
         generateBundle(options: NormalizedOutputOptions, bundle: OutputBundle): void {
 
@@ -87,11 +86,10 @@ export function finalizeBundles(): Plugin {
 export function writeIndexHtml(buildId: string, outputFolder: string): Plugin {
 
     const plugin: Plugin = {
-
         name: 'write-index-html',
         async writeBundle(): Promise<void> {
             await rewriteIndexHtml(outputFolder, buildId);
-        }
+        },
     };
 
     return plugin;
@@ -107,20 +105,23 @@ async function rewriteIndexHtml(outputFolder: string, buildId: string): Promise<
         outputFolder,
         'href',
         'app.css',
-        `app.${buildId}.css`);
+        `app.${buildId}.css`,
+    );
 
     // Update Javascript resources with a cache busting timestamp and an integrity hash
     await updateHtmlItem(
         outputFolder,
         'src',
         'vendor.bundle.js',
-        `vendor.${buildId}.bundle.js`);
+        `vendor.${buildId}.bundle.js`,
+    );
 
     await updateHtmlItem(
         outputFolder,
         'src',
         'app.bundle.js',
-        `app.${buildId}.bundle.js`);
+        `app.${buildId}.bundle.js`,
+    );
 }
 
 /*
@@ -130,7 +131,8 @@ async function updateHtmlItem(
     outFolder: string,
     itemType: string,
     originalName: string,
-    dynamicName: string): Promise<void> {
+    dynamicName: string,
+): Promise<void> {
 
     const integrity = await calculateItemHash(`${outFolder}/${dynamicName}`);
     const from = `${itemType}='${originalName}'`;

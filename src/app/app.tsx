@@ -52,8 +52,8 @@ export function App(props: AppProps): JSX.Element {
 
         // Subscribe to application and window events
         model.getEventBus().on(EventNames.LoginRequired, onLoginRequired);
-        window.onresize = onResize;
-        window.onstorage = onStorage;
+        window.addEventListener('onresize', onResize);
+        window.addEventListener('storage', onStorage);
 
         // Initialise the main view model the first time
         await initialiseData();
@@ -100,14 +100,13 @@ export function App(props: AppProps): JSX.Element {
         model.getEventBus().detach(EventNames.LoginRequired, onLoginRequired);
 
         // Unsubscribe from window events
-        window.onresize = null;
-        window.onstorage = null;
+        window.removeEventListener('onresize', onResize);
+        window.removeEventListener('storage', onStorage);
     }
 
     /*
      * Move to the login required view if there is no access token or if the session has expired
      */
-    /* eslint-disable @typescript-eslint/no-unused-vars */
     async function onLoginRequired(_event: LoginRequiredEvent): Promise<void> {
         navigate('/loggedout');
     }
@@ -256,7 +255,6 @@ export function App(props: AppProps): JSX.Element {
      */
     function getErrorProps(): ErrorSummaryViewProps {
 
-        /* eslint-disable @typescript-eslint/no-non-null-assertion */
         return {
             error: error!,
             errorsToIgnore: [],
