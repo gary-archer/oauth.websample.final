@@ -11,7 +11,7 @@
   "scripts": {
     "lint": "oxlint . && dprint check **/*.ts",
     "start": "rm -rf dist && tsx tools/start.ts",
-    "build": "rm -rf dist && NODE_OPTIONS='--import tsx' rollup --config build/rollup.config.ts"
+    "build": "rm -rf dist && rolldown --config build/rolldown.config.ts"
   },
   "dependencies": {
     "js-event-bus": "^1.1.1",

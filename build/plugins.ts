@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import open from 'open';
 import path from 'path';
-import {NormalizedOutputOptions, OutputBundle, OutputChunk, Plugin} from 'rollup';
+import {NormalizedOutputOptions, OutputBundle, OutputChunk, Plugin} from 'rolldown';
 
 /*
  * A simple file copy plugin
@@ -12,7 +12,6 @@ export function copyFiles(outputDir: string, files: string[]): Plugin {
     return {
         name: 'copy-files',
         writeBundle: {
-            sequential: true,
             async handler() {
 
                 for (const file of files) {
@@ -34,7 +33,6 @@ export function notifyBrowser(): Plugin {
     const plugin: Plugin = {
         name: 'notify-browser',
         writeBundle: {
-            sequential: true,
             async handler() {
 
                 const webHostUrl = 'https://www.authsamples-dev.com';
@@ -62,7 +60,7 @@ export function finalizeBundles(): Plugin {
 
     const plugin: Plugin = {
         name: 'finalize-bundles',
-        generateBundle(options: NormalizedOutputOptions, bundle: OutputBundle): void {
+        generateBundle(_options: NormalizedOutputOptions, bundle: OutputBundle): void {
 
             for (const file of Object.values(bundle)) {
 

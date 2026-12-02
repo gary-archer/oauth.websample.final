@@ -46,9 +46,9 @@ const wss = new WebSocketServer({
 });
 
 /*
- * Add a reload endpoint that rollup builds call, which notifies the browser client to reload itself
+ * Add a reload endpoint that rolldown builds call, which notifies the browser client to reload itself
  */
-app.get('/reload', (request: Request, response: Response) => {
+app.get('/reload', (_request: Request, response: Response) => {
 
     console.log('Web socket server broadcasting reload event ...');
     for (const client of wss.clients) {
