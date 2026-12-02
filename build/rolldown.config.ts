@@ -2,7 +2,7 @@ import tailwind from '@tailwindcss/postcss';
 import cssnano from 'cssnano';
 import {randomUUID} from 'node:crypto';
 import path from 'node:path';
-import {defineConfig, RolldownOptions} from 'rolldown';
+import {defineConfig, type RolldownOptions} from 'rolldown';
 import postcss from 'rollup-plugin-postcss';
 import {copyFiles, finalizeBundles, notifyBrowser, writeIndexHtml} from './plugins.js';
 

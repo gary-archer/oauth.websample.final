@@ -1,10 +1,10 @@
 import EventBus from 'js-event-bus';
-import {GetOptions} from '../../api/client/getOptions';
+import type {GetOptions} from '../../api/client/getOptions';
 import {ApiClient} from '../../api/client/apiClient';
 import {ErrorCodes} from '../../errors/errorCodes';
 import {ErrorFactory} from '../../errors/errorFactory';
 import {UIError} from '../../errors/uiError';
-import {TransactionsViewState} from './transactionsViewState';
+import type {TransactionsViewState} from './transactionsViewState';
 
 /*
  * The transactions view model manages API state

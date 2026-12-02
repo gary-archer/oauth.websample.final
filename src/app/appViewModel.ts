@@ -1,13 +1,13 @@
 import EventBus from 'js-event-bus';
 import {ApiClient} from '../api/client/apiClient';
-import {Configuration} from '../configuration/configuration';
+import type {Configuration} from '../configuration/configuration';
 import {ConfigurationLoader} from '../configuration/configurationLoader';
 import {ErrorFactory} from '../errors/errorFactory';
 import {UIError} from '../errors/uiError';
 import {EventNames} from '../events/eventNames';
 import {ErrorConsoleReporter} from '../errors/errorConsoleReporter';
 import {ReloadDataEvent} from '../events/reloadDataEvent';
-import {OAuthClient} from '../oauth/oauthClient';
+import type {OAuthClient} from '../oauth/oauthClient';
 import {OAuthClientImpl} from '../oauth/oauthClientImpl';
 import {ViewModelStore} from './viewModelStore';
 

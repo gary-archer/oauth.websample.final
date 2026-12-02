@@ -1,4 +1,4 @@
-import {CompanyTransactions} from '../../api/entities/companyTransactions';
+import type {CompanyTransactions} from '../../api/entities/companyTransactions';
 import {UIError} from '../../errors/uiError';
 
 /*

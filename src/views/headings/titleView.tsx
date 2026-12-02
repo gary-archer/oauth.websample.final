@@ -1,7 +1,7 @@
-import {JSX} from 'react';
+import type {JSX} from 'react';
 import {UserInfoView} from '../userInfo/userInfoView';
 import {HeadingView} from './headingView';
-import {TitleViewProps} from './titleViewProps';
+import type {TitleViewProps} from './titleViewProps';
 
 /*
  * Render the title area, which contains a heading and user info

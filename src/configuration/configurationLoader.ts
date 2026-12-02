@@ -1,5 +1,5 @@
 import {ErrorFactory} from '../errors/errorFactory';
-import {Configuration} from './configuration';
+import type {Configuration} from './configuration';
 import {productionCloudNativeConfiguration, productionServerlessConfiguration} from './productionConfiguration';
 
 /*

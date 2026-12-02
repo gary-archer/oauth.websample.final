@@ -1,7 +1,7 @@
-import {JSX} from 'react';
-import {ErrorField} from '../../errors/errorField';
+import type {JSX} from 'react';
+import type {ErrorField} from '../../errors/errorField';
 import {ErrorFormatter} from '../../errors/errorFormatter';
-import {ErrorDetailsViewProps} from './errorDetailsViewProps';
+import type {ErrorDetailsViewProps} from './errorDetailsViewProps';
 
 /*
  * Manages rendering the error detailed view

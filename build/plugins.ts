@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import open from 'open';
 import path from 'path';
-import {NormalizedOutputOptions, OutputBundle, OutputChunk, Plugin} from 'rolldown';
+import type {NormalizedOutputOptions, OutputBundle, OutputChunk, Plugin} from 'rolldown';
 
 /*
  * A simple file copy plugin

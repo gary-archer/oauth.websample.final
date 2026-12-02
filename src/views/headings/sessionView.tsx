@@ -1,7 +1,7 @@
-import {JSX, useEffect, useState} from 'react';
+import {type JSX, useEffect, useState} from 'react';
 import {EventNames} from '../../events/eventNames';
 import {NavigatedEvent} from '../../events/navigatedEvent';
-import {SessionViewProps} from './sessionViewProps';
+import type {SessionViewProps} from './sessionViewProps';
 
 /*
  * Render the session id used by API logs once data is loaded

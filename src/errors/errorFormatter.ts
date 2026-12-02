@@ -1,4 +1,4 @@
-import {ErrorField} from './errorField';
+import type {ErrorField} from './errorField';
 import {UIError} from './uiError';
 
 /*

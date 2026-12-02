@@ -1,7 +1,7 @@
-import {JSX, MouseEvent, useState} from 'react';
+import {type JSX, type MouseEvent, useState} from 'react';
 import ReactModal from 'react-modal';
 import {ErrorDetailsView} from './errorDetailsView';
-import {ErrorSummaryViewProps} from './errorSummaryViewProps';
+import type {ErrorSummaryViewProps} from './errorSummaryViewProps';
 
 /*
  * Manages rendering of error summary information

@@ -1,8 +1,8 @@
-import {JSX, useEffect} from 'react';
+import {type JSX, useEffect} from 'react';
 import {EventNames} from '../../events/eventNames';
 import {NavigatedEvent} from '../../events/navigatedEvent';
 import {HtmlStorageHelper} from '../../utilities/htmlStorageHelper';
-import {LoginRequiredViewProps} from './loginRequiredViewProps';
+import type {LoginRequiredViewProps} from './loginRequiredViewProps';
 
 /*
  * Render the login required view

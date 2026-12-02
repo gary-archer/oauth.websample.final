@@ -1,8 +1,8 @@
 import EventBus from 'js-event-bus';
 import {ApiClient} from '../../api/client/apiClient';
-import {GetOptions} from '../../api/client/getOptions';
+import type {GetOptions} from '../../api/client/getOptions';
 import {ErrorFactory} from '../../errors/errorFactory';
-import {UserInfoViewState} from './userInfoViewState';
+import type {UserInfoViewState} from './userInfoViewState';
 
 /*
  * The user info view model manages API state

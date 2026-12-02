@@ -1,26 +1,26 @@
-import {JSX, useEffect, useState} from 'react';
+import {type JSX, useEffect, useState} from 'react';
 import Modal from 'react-modal';
 import {Route, Routes, useNavigate} from 'react-router';
 import {EventNames} from '../events/eventNames';
 import {LoginRequiredEvent} from '../events/loginRequiredEvent';
 import {HtmlStorageHelper} from '../utilities/htmlStorageHelper';
 import {CompaniesView} from '../views/companies/companiesView';
-import {CompaniesViewProps} from '../views/companies/companiesViewProps';
+import type {CompaniesViewProps} from '../views/companies/companiesViewProps';
 import {ErrorSummaryView} from '../views/errors/errorSummaryView';
-import {ErrorSummaryViewProps} from '../views/errors/errorSummaryViewProps';
+import type {ErrorSummaryViewProps} from '../views/errors/errorSummaryViewProps';
 import {ContainerView} from '../views/headings/containerView';
 import {HeaderButtonsView} from '../views/headings/headerButtonsView';
-import {HeaderButtonsViewProps} from '../views/headings/headerButtonsViewProps';
+import type {HeaderButtonsViewProps} from '../views/headings/headerButtonsViewProps';
 import {LoginRequiredView} from '../views/headings/loginRequiredView';
-import {LoginRequiredViewProps} from '../views/headings/loginRequiredViewProps';
+import type {LoginRequiredViewProps} from '../views/headings/loginRequiredViewProps';
 import {SessionView} from '../views/headings/sessionView';
-import {SessionViewProps} from '../views/headings/sessionViewProps';
+import type {SessionViewProps} from '../views/headings/sessionViewProps';
 import {TitleView} from '../views/headings/titleView';
-import {TitleViewProps} from '../views/headings/titleViewProps';
+import type {TitleViewProps} from '../views/headings/titleViewProps';
 import {TransactionsView} from '../views/transactions/transactionsView';
-import {TransactionsViewProps} from '../views/transactions/transactionsViewProps';
+import type {TransactionsViewProps} from '../views/transactions/transactionsViewProps';
 import {CurrentLocation} from '../views/utilities/currentLocation';
-import {AppProps} from './appProps';
+import type {AppProps} from './appProps';
 
 /*
  * The React application view

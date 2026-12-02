@@ -1,6 +1,6 @@
-import {Component, ErrorInfo, ReactNode} from 'react';
+import {Component, type ErrorInfo, type ReactNode} from 'react';
 import {ErrorFactory} from '../../errors/errorFactory';
-import {ErrorBoundaryState} from './errorBoundaryState';
+import type {ErrorBoundaryState} from './errorBoundaryState';
 import {ErrorDetailsView} from './errorDetailsView';
 
 /*

@@ -1,5 +1,5 @@
-import {ApiUserInfo} from '../../api/entities/apiUserInfo';
-import {OAuthUserInfo} from '../../api/entities/oauthUserInfo';
+import type {ApiUserInfo} from '../../api/entities/apiUserInfo';
+import type {OAuthUserInfo} from '../../api/entities/oauthUserInfo';
 import {UIError} from '../../errors/uiError';
 
 /*

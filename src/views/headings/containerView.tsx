@@ -1,5 +1,5 @@
-import {JSX} from 'react';
-import {ContainerViewProps} from './containerViewProps';
+import type {JSX} from 'react';
+import type {ContainerViewProps} from './containerViewProps';
 
 /*
  * The container view simply adds some spacing

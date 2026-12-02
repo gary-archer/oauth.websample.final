@@ -1,13 +1,13 @@
 import EventBus from 'js-event-bus';
-import {Company} from '../entities/company';
-import {ApiUserInfo} from '../entities/apiUserInfo';
-import {CompanyTransactions} from '../entities/companyTransactions';
-import {OAuthUserInfo} from '../entities/oauthUserInfo';
-import {Configuration} from '../../configuration/configuration';
+import type {Company} from '../entities/company';
+import type {ApiUserInfo} from '../entities/apiUserInfo';
+import type {CompanyTransactions} from '../entities/companyTransactions';
+import type {OAuthUserInfo} from '../entities/oauthUserInfo';
+import type {Configuration} from '../../configuration/configuration';
 import {ErrorFactory} from '../../errors/errorFactory';
-import {OAuthClient} from '../../oauth/oauthClient';
+import type {OAuthClient} from '../../oauth/oauthClient';
 import {FetchCache} from '../cache/fetchCache';
-import {GetOptions} from '../client/getOptions';
+import type {GetOptions} from '../client/getOptions';
 import {ApiRequestCoordinator} from './apiRequestCoordinator';
 
 /*

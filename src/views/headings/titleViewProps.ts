@@ -1,4 +1,4 @@
-import {UserInfoViewProps} from '../userInfo/userInfoViewProps';
+import type {UserInfoViewProps} from '../userInfo/userInfoViewProps';
 
 /*
  * Input to the title view

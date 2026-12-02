@@ -1,11 +1,11 @@
-import {Configuration} from '../../configuration/configuration';
+import type {Configuration} from '../configuration/configuration';
 import {ErrorCodes} from '../errors/errorCodes';
 import {ErrorFactory} from '../errors/errorFactory';
 import {UIError} from '../errors/uiError';
 import {ConcurrentActionHandler} from '../utilities/concurrentActionHandler';
 import {HtmlStorageHelper} from '../utilities/htmlStorageHelper';
-import {OAuthClient} from './oauthClient';
-import {EndLoginResponse} from './endLoginResponse';
+import type {OAuthClient} from './oauthClient';
+import type {EndLoginResponse} from './endLoginResponse';
 
 /*
  * The OAuth client implementation

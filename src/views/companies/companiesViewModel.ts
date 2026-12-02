@@ -1,8 +1,8 @@
 import EventBus from 'js-event-bus';
 import {ApiClient} from '../../api/client/apiClient';
-import {GetOptions} from '../../api/client/getOptions';
+import type {GetOptions} from '../../api/client/getOptions';
 import {ErrorFactory} from '../../errors/errorFactory';
-import {CompaniesViewState} from './companiesViewState';
+import type {CompaniesViewState} from './companiesViewState';
 
 /*
  * The companies view model manages API state

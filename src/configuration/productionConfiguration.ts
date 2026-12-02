@@ -1,4 +1,4 @@
-import {Configuration} from './configuration';
+import type {Configuration} from './configuration';
 
 /*
  * This deployment uses Serverless APIs and AWS Cognito
