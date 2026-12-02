@@ -71,12 +71,6 @@ const options: RolldownOptions = {
             return;
         }
 
-        if (warning.code === 'CIRCULAR_DEPENDENCY') {
-            if (warning.message.includes('react-router') || warning.message.includes('@remix-run')) {
-                return;
-            }
-        }
-
         warn(warning);
     },
 
