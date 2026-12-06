@@ -76,7 +76,7 @@ function responseHeadersMiddleware(request: Request, response: Response, next: N
     response.setHeader('x-frame-options', 'DENY');
     response.setHeader('x-xss-protection', '1; mode=block');
     response.setHeader('x-content-type-options', 'nosniff');
-    response.setHeader('referrer-policy', 'same-origin');
+    response.setHeader('referrer-policy', 'no-referrer');
 
     // Add cache headers to release builds to serve downloaded assets from the browser cache
     response.setHeader('cache-control', getCacheControlResponseHeader(request));

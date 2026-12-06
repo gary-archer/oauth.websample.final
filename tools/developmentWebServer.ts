@@ -95,7 +95,7 @@ function setSecurityHeaders(request: Request, response: Response, next: NextFunc
     response.setHeader('x-frame-options', 'DENY');
     response.setHeader('x-xss-protection', '1; mode=block');
     response.setHeader('x-content-type-options', 'nosniff');
-    response.setHeader('referrer-policy', 'same-origin');
+    response.setHeader('referrer-policy', 'no-referrer');
     next();
 }
 
