@@ -53,11 +53,8 @@ const options: RolldownOptions = {
             return 'vendor';
         },
 
-        // Enable source maps and us correct paths to support debugging
+        // Enable source maps for debugging and decompiling exception stack traces
         sourcemap: true,
-        sourcemapPathTransform: (relativeSourcePath: string, sourcemapPath: string) => {
-            return path.resolve(path.dirname(sourcemapPath), relativeSourcePath);
-        },
     },
 
     watch: {
