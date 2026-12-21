@@ -16,7 +16,6 @@
     "open": "^11.0.0",
     "oxlint": "^1.98.0",
     "postcss": "^8.5.35",
-    "rolldown": "^1.5.1",
-    "rollup-plugin-postcss": "^4.0.2"
+    "rolldown": "^1.5.1"
   }
 }
