@@ -7,9 +7,6 @@ import path from 'path';
 import postcss from 'postcss';
 import type {NormalizedOutputOptions, OutputBundle, OutputChunk, Plugin} from 'rolldown';
 
-/*
- * Build CSS with Tailwind, and minimize it for production builds
- */
 export function buildCss(isDevelopment: boolean, buildId: string): Plugin {
 
     const outputFileName = isDevelopment ? 'app.css' : `app.${buildId}.css`;
@@ -28,10 +25,14 @@ export function buildCss(isDevelopment: boolean, buildId: string): Plugin {
                 }
 
                 const result = await postcss(plugins).process(code, { from: id });
-                for (const message of result.messages) {
 
-                    if (message.type === 'dependency' && message.file) {
-                        this.addWatchFile(message.file);
+                // In development mode, rebuild app.css after changes to JavaScript code that uses tailwind CSS classes
+                if (isDevelopment) {
+
+                    for (const message of result.messages) {
+                        if (message.type === 'dependency' && message.file) {
+                            this.addWatchFile(message.file);
+                        }
                     }
                 }
 
@@ -41,6 +42,7 @@ export function buildCss(isDevelopment: boolean, buildId: string): Plugin {
                     source: result.css,
                 });
 
+                // Return an empty module to prevent CSS being added to JavaScript bundles
                 return 'export {}';
             },
         },

@@ -57,7 +57,7 @@ export function App(props: AppProps): JSX.Element {
 
         // Subscribe to application and window events
         model.getEventBus().on(EventNames.LoginRequired, onLoginRequired);
-        window.addEventListener('onresize', onResize);
+        window.addEventListener('resize', onResize);
         window.addEventListener('storage', onStorage);
 
         // Initialise the main view model the first time
