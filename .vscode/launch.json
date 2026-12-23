@@ -5,7 +5,9 @@
             "type": "chrome",
             "request": "launch",
             "name": "Launch SPA",
-            "url": "https://www.authsamples-dev.com/spa/"
+            "url": "https://www.authsamples-dev.com/spa/",
+            "webRoot": "${workspaceFolder}",
+            "sourceMaps": true
         }
     ]
 }
