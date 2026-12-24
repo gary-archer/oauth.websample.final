@@ -276,7 +276,7 @@ export function App(props: AppProps): JSX.Element {
     function getSessionProps(): SessionViewProps {
 
         return {
-            sessionId: HtmlStorageHelper.getDelegationId(),
+            sessionId: HtmlStorageHelper.getSessionId(),
             eventBus: model.getEventBus(),
         };
     }

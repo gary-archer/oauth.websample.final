@@ -5,7 +5,7 @@ export class HtmlStorageHelper {
 
     private static prefix = 'finalspa.';
     private static preLoginLocation = 'preLoginLocation';
-    private static delegationIdKeyName = 'delegationId';
+    private static sessionIdKeyName = 'sessionId';
     private static isLoggedIn = 'isLoggedIn';
     private static loggedOutEventKeyName = 'loggedoutEvent';
 
@@ -34,29 +34,29 @@ export class HtmlStorageHelper {
     }
 
     /*
-     * The delegation ID is a session identifier for all API requests in the user's authentication session
+     * Record the user's session ID against APIs
      */
-    public static setDelegationId(value: string): void {
+    public static setSessionId(value: string): void {
 
-        const key = `${HtmlStorageHelper.prefix}${HtmlStorageHelper.delegationIdKeyName}`;
+        const key = `${HtmlStorageHelper.prefix}${HtmlStorageHelper.sessionIdKeyName}`;
         localStorage.setItem(key, value);
     }
 
     /*
-     * Get the delegation id for display
+     * Get the session id for display
      */
-    public static getDelegationId(): string {
+    public static getSessionId(): string {
 
-        const key = `${HtmlStorageHelper.prefix}${HtmlStorageHelper.delegationIdKeyName}`;
+        const key = `${HtmlStorageHelper.prefix}${HtmlStorageHelper.sessionIdKeyName}`;
         return localStorage.getItem(key) || '';
     }
 
     /*
-     * Clear the delegation ID when the user's session ends
+     * Clear the session ID when the user's session ends
      */
-    public static clearDelegationId(): void {
+    public static clearSessionId(): void {
 
-        const key = `${HtmlStorageHelper.prefix}${HtmlStorageHelper.delegationIdKeyName}`;
+        const key = `${HtmlStorageHelper.prefix}${HtmlStorageHelper.sessionIdKeyName}`;
         localStorage.removeItem(key);
     }
 

@@ -78,7 +78,7 @@ export class OAuthClientImpl implements OAuthClient {
 
                     // Store post login details
                     HtmlStorageHelper.setIsLoggedIn(true);
-                    HtmlStorageHelper.setDelegationId(response.claims[this.configuration.delegationIdClaimName] || '');
+                    HtmlStorageHelper.setSessionId(this.getSessionId(response.claims));
 
                     // Once login is complete, return the SPA to the pre-login location
                     return HtmlStorageHelper.getAndRemovePreLoginLocation() || '/';
@@ -124,7 +124,7 @@ export class OAuthClientImpl implements OAuthClient {
      */
     public clearLoginState(): void {
         HtmlStorageHelper.clearIsLoggedIn();
-        HtmlStorageHelper.clearDelegationId();
+        HtmlStorageHelper.clearSessionId();
     }
 
     /*
@@ -246,6 +246,14 @@ export class OAuthClientImpl implements OAuthClient {
             // Handle connection errors
             throw ErrorFactory.getFromFetchError(e, url, 'OAuth agent');
         }
+    }
+
+    /*
+     * All API requests after a user authenticates use written to API logs with the same session ID
+     * The SPA renders this value for demo purposes, to enable a user to query API logs for their own user session
+     */
+    private getSessionId(idTokenClaims: any): string {
+        return idTokenClaims['delegation_id'] || idTokenClaims['sid'] || ''; 
     }
 
     /*

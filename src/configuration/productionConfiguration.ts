@@ -5,7 +5,6 @@ import type {Configuration} from './configuration';
  */
 export const productionServerlessConfiguration = {
     bffBaseUrl: 'https://bff.authsamples.com',
-    delegationIdClaimName: 'origin_jti',
 } as Configuration;
 
 /*
@@ -13,5 +12,4 @@ export const productionServerlessConfiguration = {
  */
 export const productionCloudNativeConfiguration = {
     bffBaseUrl: 'https://bff.authsamples-k8s.com',
-    delegationIdClaimName: 'delegationId',
 } as Configuration;

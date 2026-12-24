@@ -13,11 +13,7 @@ The `Token Handler Pattern` enables the following main behaviors:
 - The SPA uses modern productive development with only client side React technology.
 - The SPA static content is distributed to hundreds of locations by a CDN for best web performance.
   
-## Components
-
-Cookies are managed solely by OAuth Agent and OAuth Proxy utilities on the API side of the architecture:
-
-![SPA Architecture](./images/spa-architecture.png)
+Cookies handling is done by remote OAuth Agent and OAuth Proxy utilities on the API side of the architecture.
 
 ## Views
 
