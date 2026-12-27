@@ -77,7 +77,7 @@ server.listen(configuration.port, () => {
 /*
  * Use a strong content security policy for development
  */
-function setSecurityHeaders(request: Request, response: Response, next: NextFunction): any {
+function setSecurityHeaders(_request: Request, response: Response, next: NextFunction): any {
 
     let policy = "default-src 'none';";
     policy += " script-src 'self';";
