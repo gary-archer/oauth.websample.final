@@ -94,5 +94,5 @@ You can then test all lifecycle operations, including expiry events, multi-tab b
 * AWS CloudFront distributes web static content globally, for equal web performance.
 * AWS Certificate Manager issues and auto renews the web host's SSL certificate.
 * AWS Cognito is the default authorization server for the SPA and API components.
-* [AWS Serverless](https://github.com/gary-archer/oauth.apisample.serverless) or Kubernetes host remote API endpoints that the SPA calls.
-* Token handler components implement API-driven cookie issuing on behalf of the SPA.
+- The SPA can integrate with Kubernetes or Serverless APIs.
+- The SPA can integrate with a Kubernetes or Serverless token handler.
