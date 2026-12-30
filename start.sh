@@ -15,7 +15,7 @@ if [ $? -ne 0 ]; then
 fi
 
 #
-# See if the SPA should connect to a local API via a Docker token handler
+# The SPA can be run in an advanced mode, to connect to a local API via a Docker token handler
 #
 if [ "$DOCKERTOKENHANDLER" == 'true' ]; then
 
