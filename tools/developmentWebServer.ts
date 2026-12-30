@@ -14,8 +14,8 @@ interface Configuration {
     trustedHosts: string[];
 }
 
-const configurationFolder = process.env.LOCALAPI
-    ? './deployment/environments/dev-localapi'
+const configurationFolder = process.env.DOCKERTOKENHANDLER
+    ? './deployment/environments/dev-dockertokenhandler'
     : './deployment/environments/dev';
 
 const configurationJson = await fs.readFile(`${configurationFolder}/webhost.config.json`, 'utf-8');

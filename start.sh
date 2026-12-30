@@ -15,29 +15,24 @@ if [ $? -ne 0 ]; then
 fi
 
 #
-# When connecting the SPA to a local API, run token handler components in Docker
+# See if the SPA should connect to a local API via a Docker token handler
 #
-if [ "$LOCALAPI" == 'true' ]; then
+if [ "$DOCKERTOKENHANDLER" == 'true' ]; then
 
   if [ "$SECRETS_FOLDER" == '' ]; then
     echo 'You must supply a SECRETS_FOLDER environment variable'
     exit 1
   fi
 
-  rm -rf localtokenhandler 2>/dev/null
-  git clone https://github.com/gary-archer/oauth.tokenhandler.cloudnative localtokenhandler
+  rm -rf dockertokenhandler 2>/dev/null
+  git clone https://github.com/gary-archer/oauth.tokenhandler.cloudnative dockertokenhandler
   if [ $? -ne 0 ]; then
     echo ' Problem encountered downloading local token handler resources'
     exit 1
   fi
 
-  echo 'Building local token handler components ...'
-  ./localtokenhandler/docker/build.sh
-  if [ $? -ne 0 ]; then
-    exit 1
-  fi
-
-  ./localtokenhandler/docker/deploy.sh
+  echo 'Running Docker token handler ...'
+  ./dockertokenhandler/start.sh
   if [ $? -ne 0 ]; then
     exit 1
   fi

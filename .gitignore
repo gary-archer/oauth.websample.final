@@ -4,5 +4,5 @@ dist
 certs/*.p12
 certs/*.crt
 certs/*.key
-localtokenhandler
+dockertokenhandler
 .package

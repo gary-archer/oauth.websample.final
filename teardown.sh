@@ -7,5 +7,5 @@
 cd "$(dirname "${BASH_SOURCE[0]}")"
 
 if [ "$(docker ps | grep oauthagent)" != '' ]; then
-  ./localtokenhandler/docker/teardown.sh
+  ./dockertokenhandler/teardown.sh
 fi

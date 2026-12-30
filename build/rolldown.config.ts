@@ -8,8 +8,8 @@ const buildId = randomUUID().slice(0, 8);
 const outputFolder = 'dist';
 
 // Get the correct configuration file for development
-const developmentConfigurationFile = process.env.LOCALAPI === 'true'
-    ? './deployment/environments/dev-localapi/spa.config.json'
+const developmentConfigurationFile = process.env.DOCKERTOKENHANDLER === 'true'
+    ? './deployment/environments/dev-dockertokenhandler/spa.config.json'
     : './deployment/environments/dev/spa.config.json';
 
 // dprint-ignore
