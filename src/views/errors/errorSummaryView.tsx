@@ -56,9 +56,14 @@ export function ErrorSummaryView(props: ErrorSummaryViewProps): JSX.Element {
             handleClose: handleDetailsDialogClose,
         };
 
+        // Set the width to align with tailwindcss max-w-screen-2xl, which is 1536px
         const customStyles = {
             overlay: {
                 backgroundColor: 'lightgray',
+            },
+            content: {
+                maxWidth: '1536px',
+                margin: 'auto',
             },
         };
 

@@ -61,9 +61,7 @@ fi
 #
 # Ensure that live reload calls from rolldown trust the Express static content server's SSL certificate
 #
-if [ "$NODE_EXTRA_CA_CERTS" == '' ]; then
-  export NODE_EXTRA_CA_CERTS='./certs/authsamples-dev.ca.crt'
-fi
+export NODE_EXTRA_CA_CERTS='./certs/authsamples-dev.ca.crt'
 
 #
 # Build the SPA using a bundler and run a development web server
