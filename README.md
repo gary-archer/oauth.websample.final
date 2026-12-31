@@ -89,10 +89,9 @@ You can then test all lifecycle operations, including expiry events, multi-tab b
 
 ## Infrastructure
 
-* AWS Route 53 provides custom hosting domains.
-* AWS S3 is the upload point for web static content.
-* AWS CloudFront distributes web static content globally, for equal web performance.
-* AWS Certificate Manager issues and auto renews the web host's SSL certificate.
-* AWS Cognito is the default authorization server for the SPA and API components.
-- The SPA can integrate with Kubernetes or Serverless APIs.
-- The SPA can integrate with a Kubernetes or Serverless token handler.
+The SPA builds to web static content that I deploy to AWS:
+
+* Route 53 provides the DNS hostname for https://www.authsamples.com.
+* S3 is the upload point for web static content.
+* CloudFront distributes web static content globally, for equal web performance.
+* Certificate Manager issues and auto renews the web host's SSL certificate.
