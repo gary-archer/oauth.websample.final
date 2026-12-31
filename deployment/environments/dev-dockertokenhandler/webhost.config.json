@@ -1,5 +1,4 @@
 {
-    "hostname": "www.authsamples-dev.com",
     "port": 443,
     "sslCertificateFileName": "certs/authsamples-dev.ssl.p12",
     "sslCertificatePassword": "Password1",
