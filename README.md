@@ -95,6 +95,6 @@ The SPA builds to web static content that I deploy to AWS:
 
 ## Further Information
 
-- The [Final React SPA](https://github.com/gary-archer/oauth.blog/tree/master/public/posts/final-spa-overview.mdx) post provides a walkthrough of the final SPA's key behaviors.
+- The [Final React SPA](https://github.com/gary-archer/oauth.blog/tree/master/public/posts/final-spa-overview.mdx) posts explain the setup and OAuth integration.
 - The [Web Content Delivery](https://github.com/gary-archer/oauth.websample.final) post explains deployment to a content delivery network.
 - The [API Journey - Client Side](https://github.com/gary-archer/oauth.blog/tree/master/public/posts/api-journey-client-side.mdx) post provides details on reliability behaviors.
