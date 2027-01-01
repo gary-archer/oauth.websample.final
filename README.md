@@ -84,7 +84,7 @@ You can then test all lifecycle operations, including expiry events, multi-tab b
 
 - The app's code uses TypeScript and its views use React.
 
-## Infrastructure
+## Cloud Infrastructure
 
 The SPA builds to web static content that I deploy to AWS:
 
