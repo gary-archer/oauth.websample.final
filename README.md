@@ -36,7 +36,7 @@ Login at https://www.authsamples.com/ with the following AWS Cognito test accoun
 ## Local Development Quick Start
 
 Run the code sample from a terminal on Linux, macOS or Windows (with Git bash).  
-The SPA uses [Real World OAuth Development URLs](https://github.com/gary-archer/oauth.blog/blob/master/public/posts/developer-ssl-setup.mdx#real-world-oauth-development-urls) on a local computer.  
+The SPA uses [Real World OAuth Development URLs](https://github.com/gary-archer/oauth.blog/blob/master/public/posts/oauth-domain-setup.mdx) on a local computer.  
 
 ### Administrator Setup
 
@@ -78,20 +78,21 @@ Then run the SPA, which does not require admin permissions:
 The browser then opens at `https://www.authsamples-dev.com/` and you can sign in with the test account.\
 You can then test all lifecycle operations, including expiry events, multi-tab browsing and multi-tab logout.
 
-## Further Information
-
-* See the [API Journey - Client Side](https://github.com/gary-archer/oauth.blog/tree/master/public/posts/api-journey-client-side.mdx) for further information on the app's behaviour.
-* See blog posts for further details specific to the SPA, starting in the [Final SPA Overview](https://github.com/gary-archer/oauth.blog/tree/master/public/posts/final-spa-overview.mdx).
-
 ## Programming Languages
 
-* The app's code uses TypeScript and its views use React.
+- The app's code uses TypeScript and its views use React.
 
 ## Infrastructure
 
 The SPA builds to web static content that I deploy to AWS:
 
-* Route 53 provides the DNS hostname for https://www.authsamples.com.
-* S3 is the upload point for web static content.
-* CloudFront distributes web static content globally, for equal web performance.
-* Certificate Manager issues and auto renews the web host's SSL certificate.
+- Route 53 provides the DNS hostname for https://www.authsamples.com.
+- S3 is the upload point for web static content.
+- CloudFront distributes web static content globally, for equal web performance.
+- Certificate Manager issues and auto renews the web host's SSL certificate.
+
+## Further Information
+
+- The [Final React SPA](https://github.com/gary-archer/oauth.blog/tree/master/public/posts/final-spa-overview.mdx) post provides a walkthrough of the final SPA's key behaviors.
+- The [Web Content Delivery](https://github.com/gary-archer/oauth.websample.final) post explains deployment to a content delivery network.
+- The [API Journey - Client Side](https://github.com/gary-archer/oauth.blog/tree/master/public/posts/api-journey-client-side.mdx) post provides details on reliability behaviors.
