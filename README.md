@@ -13,15 +13,17 @@ The `Token Handler Pattern` enables the following main behaviors:
 - The SPA uses modern productive development with only client side React technology.
 - The SPA static content is distributed to hundreds of locations by a CDN for best web performance.
   
-Cookies handling is done by remote token handler utilities deployed to the API side of the architecture in AWS.
-
-## Views
-
-The SPA is a simple UI with some basic navigation between views, to render fictional investment resources.\
-Its data is returned from an OAuth-secured API that uses claims-based authorization.\
-The SPA uses user attributes from both the OpenID Connect userinfo endpoint and its API. 
+The SPA uses basic navigation between views, to render fictional investment resources.  
+The SPA uses user attributes from both the OpenID Connect userinfo endpoint and its API.  
 
 ![SPA Views](./images/spa-views.png)
+
+## Remote APIs
+
+The SPA calls multiple types of internet APIs:
+
+- An investments API returns data for the SPA's views.
+- A token handler issues cookies to the SPA and translates them to access tokens during API requests.
 
 ## Online System
 
